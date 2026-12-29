@@ -30,6 +30,8 @@ material from the 3rd and 2nd editions (DIP3E and DIP2E).
 .
 ├── Ch.03/
 │   ├── main.ipynb       # Interactive Chapter 3 experiments
+│   ├── formulas.md      # Formulas as implemented in the notebook
+│   ├── textbook_formulas.md # Textbook-style Chapter 3 formulas
 │   ├── cameraman.jpg    # Example image
 │   └── input_image.png  # Example image
 ├── pyproject.toml       # Python dependencies
