@@ -34,6 +34,9 @@ material from the 3rd and 2nd editions (DIP3E and DIP2E).
 │   ├── textbook_formulas.md # Textbook-style Chapter 3 formulas
 │   ├── cameraman.jpg    # Example image
 │   └── input_image.png  # Example image
+├── Ch.04/
+│   ├── main.ipynb       # Chapter 4 notebook
+│   └── textbook_formulas.md # Textbook-style Chapter 4 formulas
 ├── pyproject.toml       # Python dependencies
 └── uv.lock              # Reproducible dependency lockfile
 ```
